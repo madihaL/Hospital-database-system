@@ -1,0 +1,15 @@
+<html>
+<form action="p1.jsp" method="post">
+<center>
+<h1>Hospital Database Management System</h1><br><br>
+<br><ul="disc">
+<li><a href="hsave.jsp">Add Patient</a><br></li>
+<li><a href="hupdate.jsp">Update Patient</a><br></li>
+<li><a href="hdelete.jsp">Delete Patient</a><br></li>
+<li><a href="hsearch.jsp">Search Patient</a><br></li>
+<li><a href="hdisplay.jsp">DisplayPatient</a><br></li>
+<li><a href="hlogin.jsp">Exit</a><br></li>
+</ul>
+</form>
+</body>
+</html>
