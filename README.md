@@ -33,3 +33,9 @@ The main objective of this project is to reduce manual hospital record managemen
 
 Conclusion
 This project demonstrates the implementation of Advanced Java concepts with database integration to create a reliable and efficient Hospital Database Management System.
+
+## Contact
+
+For the complete project, collaboration, or further development support, feel free to connect with me on LinkedIn.
+
+- LinkedIn:Madiha Lakhani
